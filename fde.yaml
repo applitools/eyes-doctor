@@ -1,10 +1,11 @@
 # FDE repo metadata. All eight fields are required. The dashboard and catalog read this file.
-# Fill it in by running: node .fde/init.mjs
-name: TODO
-description: TODO
+# Reference: https://claude.ai/artifact/BG5T3LmcFezVTWjMV5fa6A
+name: eyes-doctor
+description: Eyes Doctor CLI
 type: companion-app
-jira: TODO
-owner: TODO
-backup_owner: TODO
-support: TODO
+jira: FDE-57
+owner: Chris Allulis
+backup_owner: Cameron Hardy
+# Proposed by the builder. Chris confirms or changes it at FDE approval.
+support: best-effort
 install: See README.md, "Install".

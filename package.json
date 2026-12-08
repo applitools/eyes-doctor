@@ -1,14 +1,14 @@
 {
-  "name": "fde-template-companion-app",
+  "name": "eyes-doctor",
   "version": "0.1.0",
-  "description": "FDE template: a tool that enhances Applitools Eyes without connecting to another system.",
+  "description": "Eyes Doctor CLI",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=20"
   },
   "bin": {
-    "fde-template-companion-app": "dist/bin.js"
+    "eyes-doctor": "dist/bin.js"
   },
   "files": [
     "dist",
