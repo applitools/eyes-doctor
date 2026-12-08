@@ -1,0 +1,10 @@
+# FDE repo metadata. All eight fields are required. The dashboard and catalog read this file.
+# Fill it in by running: node .fde/init.mjs
+name: TODO
+description: TODO
+type: companion-app
+jira: TODO
+owner: TODO
+backup_owner: TODO
+support: TODO
+install: See README.md, "Install".

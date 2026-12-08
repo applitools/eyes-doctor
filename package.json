@@ -1,0 +1,31 @@
+{
+  "name": "fde-template-companion-app",
+  "version": "0.1.0",
+  "description": "FDE template: a tool that enhances Applitools Eyes without connecting to another system.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "fde-template-companion-app": "dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "fde.yaml"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "gates": "node .fde/gates.mjs",
+    "check": "npm run typecheck && npm test && npm run build && node .fde/gates.mjs",
+    "start": "node dist/bin.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
