@@ -1,7 +1,7 @@
 # FDE repo metadata. All eight fields are required. The dashboard and catalog read this file.
 # Reference: https://claude.ai/artifact/BG5T3LmcFezVTWjMV5fa6A
 name: eyes-doctor
-description: Eyes Doctor CLI
+description: Checks that a machine can reach Applitools Eyes and that its key works, with the fix for each problem.
 type: companion-app
 jira: FDE-57
 owner: Chris Allulis

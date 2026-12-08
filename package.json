@@ -1,7 +1,7 @@
 {
   "name": "eyes-doctor",
   "version": "0.1.0",
-  "description": "Eyes Doctor CLI",
+  "description": "Checks that a machine can reach Applitools Eyes and that its key works, with the fix for each problem.",
   "private": true,
   "type": "module",
   "engines": {
